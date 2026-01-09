@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Video -->
+    <video autoplay muted loop class="video-bg">
+        <source src="./Form1.mp4" type="video/mp4">
+    </video>
+
+    <!-- Form -->
+    <div class="container">
+        <h2>Registration Form</h2>
+
+        <form id="myForm">
+
+            <div class="input-group">
+                <label>First Name</label>
+                <input type="text" id="fname" placeholder="Enter First Name">
+                <div class="error" id="fnameError">Enter a valid first name</div>
+            </div>
+
+            <div class="input-group">
+                <label>Last Name</label>
+                <input type="text" id="lname" placeholder="Enter Last Name">
+                <div class="error" id="lnameError">Enter a valid last name</div>
+            </div>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="text" id="email" placeholder="Enter Your Email">
+                <div class="error" id="emailError">Enter a valid email</div>
+            </div>
+
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="text" id="phone" placeholder="Enter Your Mobile Number">
+                <div class="error" id="phoneError">Enter 10 digit number</div>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Enter Your Password">
+                <div class="show-btn" onclick="togglePassword('password')">Show / Hide Password</div>
+                <div class="error" id="passwordError">Minimum 6 characters</div>
+            </div>
+
+            <div class="input-group">
+                <label>Confirm Password</label>
+                <input type="password" id="cpassword" placeholder="Confirm your Password">
+                <div class="show-btn" onclick="togglePassword('cpassword')">Show / Hide Password</div>
+                <div class="error" id="cpasswordError">Passwords do not match</div>
+            </div>
+
+            <button type="submit" id="submitBtn">Submit</button>
+            <div class="success-message" id="successMsg">✔ Data Saved Successfully!</div>
+
+        </form>
+    </div>
+
+    <!-- Table For Saving Data
+    <table id="dataTable">
+        <tr>
+            <th>F.Name</th>
+            <th>L.Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Password</th>
+            <th>Edit</th>
+            <th>Delete</th>
+        </tr>
+    </table> -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
